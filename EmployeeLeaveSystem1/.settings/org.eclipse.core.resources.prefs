@@ -1,0 +1,6 @@
+eclipse.preferences.version=1
+encoding//WebContent/admin/partials.jsp=UTF-8
+encoding//WebContent/employee/dashboard.jsp=UTF-8
+encoding//src/controllers/admin/ProfileServlet.java=UTF-8
+encoding//src/dao/EmployeeDAO.java=UTF-8
+encoding//src/model/LeaveRequest.java=UTF-8
